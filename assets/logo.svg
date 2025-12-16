@@ -1,0 +1,31 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 700 240"
+  role="img"
+  aria-label="ZenithCodePT logo"
+>
+  <style>
+    .brand {
+      fill: #ffffff;
+    }
+  </style>
+
+  <!-- Chapéu "^" (Zenith) -->
+  <path
+    d="M350 40 L390 90 L370 90 L350 60 L330 90 L310 90 Z"
+    class="brand"
+  />
+
+  <!-- Texto da marca -->
+  <text
+    x="350"
+    y="185"
+    text-anchor="middle"
+    font-size="72"
+    font-weight="600"
+    font-family="Montserrat, Inter, Arial, sans-serif"
+    class="brand"
+  >
+    ZenithCodePT
+  </text>
+</svg>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZenithCodePT - Portefólio</title>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+
+  <!-- Header -->
+  <header class="bg-blue-900 text-white py-12 dark:bg-slate-900 dark:text-white">
+    <div class="container mx-auto text-center">
+      <img src="./assets/logo.svg" alt="ZenithCodePT Logo" class="mx-auto w-64 mb-4">
+      <!-- <h1 class="text-4xl font-bold mb-2">ZenithCodePT</h1> -->
+      <p class="text-lg">Tecnologia clara. Soluções objetivas.</p>
+      <nav class="mt-6 space-x-6">
+        <a href="#sobre" class="hover:underline">Sobre</a>
+        <a href="#servicos" class="hover:underline">Serviços</a>
+        <!-- <a href="#portfolio" class="hover:underline">Portefólio</a> -->
+        <a href="#contacto" class="hover:underline">Contacto</a>
+        <button id="theme-toggle" class="ml-4 inline-flex items-center justify-center px-3 py-2 rounded bg-white text-gray-800 hover:bg-gray-100 dark:bg-gray-700 dark:text-gray-100">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sobre -->
+  <section id="sobre" class="py-16">
+    <div class="container mx-auto max-w-3xl text-center">
+      <h2 class="text-3xl font-bold text-blue-900 dark:text-blue-300 mb-6">Sobre a ZenithCodePT</h2>
+      <p class="text-lg leading-relaxed">
+        A <strong>ZenithCodePT</strong> dedica-se à criação de soluções tecnológicas modernas, eficientes e robustas.
+        Focamo-nos em desenvolvimento web, automação, backend escalável e integração de sistemas — sempre com uma abordagem limpa, estruturada e centrada no utilizador.
+      </p>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-16 bg-gray-100 dark:bg-gray-800">
+    <div class="container mx-auto max-w-6xl">
+      <h2 class="text-3xl font-bold text-center text-blue-900 dark:text-blue-300 mb-12">Serviços</h2>
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition dark:bg-gray-800 dark:shadow-none">
+          <h3 class="font-semibold text-xl mb-2 dark:text-gray-100">Desenvolvimento Web</h3>
+          <p>Criação de websites e aplicações web modernas e responsivas.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition dark:bg-gray-800 dark:shadow-none">
+          <h3 class="font-semibold text-xl mb-2 dark:text-gray-100">Integração de Sistemas</h3>
+          <p>Conexão entre diferentes plataformas e APIs para processos mais eficientes.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition dark:bg-gray-800 dark:shadow-none">
+          <h3 class="font-semibold text-xl mb-2 dark:text-gray-100">Automação</h3>
+          <p>Automatização inteligente de processos empresariais.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition dark:bg-gray-800 dark:shadow-none">
+          <h3 class="font-semibold text-xl mb-2 dark:text-gray-100">Consultoria</h3>
+          <p>Arquitetura de software, bases de dados e boas práticas de engenharia.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition dark:bg-gray-800 dark:shadow-none">
+          <h3 class="font-semibold text-xl mb-2 dark:text-gray-100">Desenvolvimento de Bots</h3>
+          <p>Bots e ferramentas personalizadas para automatização e suporte.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition dark:bg-gray-800 dark:shadow-none">
+          <h3 class="font-semibold text-xl mb-2 dark:text-gray-100">Suporte Contínuo</h3>
+          <p>Manutenção e acompanhamento de soluções digitais em produção.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portefólio -->
+  <!-- <section id="portfolio" class="py-16">
+    <div class="container mx-auto max-w-6xl">
+      <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">Portefólio</h2>
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+          <h3 class="font-semibold text-xl mb-2">Projeto 1</h3>
+          <p>Descrição curta do projeto ou link para demo.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+          <h3 class="font-semibold text-xl mb-2">Projeto 2</h3>
+          <p>Descrição curta do projeto ou link para demo.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+          <h3 class="font-semibold text-xl mb-2">Projeto 3</h3>
+          <p>Descrição curta do projeto ou link para demo.</p>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 bg-gray-100 dark:bg-gray-800">
+    <div class="container mx-auto max-w-3xl text-center">
+      <h2 class="text-3xl font-bold text-blue-900 dark:text-blue-300 mb-6">Contacto</h2>
+      <p class="text-lg">
+        Para serviços ou parcerias: 
+        <a href="mailto:zenithcodept@proton.me" class="text-blue-700 hover:underline">zenithcodept@proton.me</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white py-6 text-center dark:bg-slate-900">
+    &copy; 2025 ZenithCodePT. Todos os direitos reservados.
+  </footer>
+
+  <script>
+    (function(){
+      const stored = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark = stored ? stored === 'dark' : prefersDark;
+      if(isDark) document.documentElement.classList.add('dark');
+
+      const btn = document.getElementById('theme-toggle');
+      if(!btn) return;
+      function updateBtn(){
+        btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+      }
+      btn.addEventListener('click', ()=>{
+        const dark = document.documentElement.classList.toggle('dark');
+        localStorage.setItem('theme', dark ? 'dark' : 'light');
+        updateBtn();
+      });
+      updateBtn();
+    })();
+  </script>
+
+</body>
+</html>
